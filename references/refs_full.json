@@ -1,0 +1,1070 @@
+[
+ {
+  "n": 1,
+  "title": "A Comprehensive Survey on Local Differential Privacy toward Data Statistics and Analysis",
+  "year": "2020",
+  "venue": "Sensors",
+  "issn": "1424-8220",
+  "doi": "10.3390/s20247030",
+  "oa": "gold",
+  "authors": [
+   "Teng Wang",
+   "Xuefeng Zhang",
+   "Jingyu Feng",
+   "Xinyu Yang"
+  ],
+  "volume": "20",
+  "issue": "24",
+  "pages": "7030"
+ },
+ {
+  "n": 2,
+  "title": "A Comprehensive Survey on Local Differential Privacy",
+  "year": "2020",
+  "venue": "Security and Communication Networks",
+  "issn": "1939-0122",
+  "doi": "10.1155/2020/8829523",
+  "oa": "hybrid",
+  "authors": [
+   "Xingxing Xiong",
+   "Shubo Liu",
+   "Dan Li",
+   "Zhaohui Cai",
+   "Xiaoguang Niu"
+  ],
+  "volume": "2020",
+  "issue": null,
+  "pages": "1-29"
+ },
+ {
+  "n": 3,
+  "title": "Subsampled Rényi Differential Privacy and Analytical Moments Accountant",
+  "year": "2020",
+  "venue": "J. Privacy and Confidentiality",
+  "issn": "2575-8527",
+  "doi": "10.29012/jpc.723",
+  "oa": "diamond",
+  "authors": [
+   "Yu-Xiang Wang",
+   "Borja Balle",
+   "Shiva Prasad Kasiviswanathan"
+  ],
+  "volume": "10",
+  "issue": "2",
+  "pages": null
+ },
+ {
+  "n": 4,
+  "title": "Frequency estimation under local differential privacy",
+  "year": "2021",
+  "venue": "PVLDB",
+  "issn": "2150-8097",
+  "doi": "10.14778/3476249.3476261",
+  "oa": "green",
+  "authors": [
+   "Graham Cormode",
+   "Samuel Maddock",
+   "Carsten R. Maple"
+  ],
+  "volume": "14",
+  "issue": "11",
+  "pages": "2046-2058"
+ },
+ {
+  "n": 5,
+  "title": "Local differential privacy protection for wearable device data",
+  "year": "2022",
+  "venue": "PLoS ONE",
+  "issn": "1932-6203",
+  "doi": "10.1371/journal.pone.0272766",
+  "oa": "gold",
+  "authors": [
+   "Zhangbing Li",
+   "Baichuan Wang",
+   "Jinsheng Li",
+   "Yi Hua",
+   "Shaobo Zhang"
+  ],
+  "volume": "17",
+  "issue": "8",
+  "pages": "e0272766"
+ },
+ {
+  "n": 6,
+  "title": "Longitudinal attacks against iterative data collection with local differential privacy",
+  "year": "2024",
+  "venue": "Turk. J. Electr. Eng. Comput. Sci.",
+  "issn": "1300-0632",
+  "doi": "10.55730/1300-0632.4063",
+  "oa": "diamond",
+  "authors": [
+   "Mehmet Emre Gürsoy"
+  ],
+  "volume": "32",
+  "issue": "1",
+  "pages": "198-218"
+ },
+ {
+  "n": 7,
+  "title": "Adaptive personalized privacy-preserving data collection scheme with local differential privacy",
+  "year": "2024",
+  "venue": "J. King Saud Univ. CIS",
+  "issn": "1319-1578",
+  "doi": "10.1016/j.jksuci.2024.102042",
+  "oa": "hybrid",
+  "authors": [
+   "Haina Song",
+   "Hua Shen",
+   "Nan Zhao",
+   "Zhangqing He",
+   "Wei Hao Xiong",
+   "Minghu Wu",
+   "Mingwu Zhang"
+  ],
+  "volume": "36",
+  "issue": "4",
+  "pages": "102042"
+ },
+ {
+  "n": 8,
+  "title": "SHieLD: a personalized local differential privacy framework for continual reports",
+  "year": "2026",
+  "venue": "Journal of Big Data",
+  "issn": "2196-1115",
+  "doi": "10.1186/s40537-026-01491-9",
+  "oa": "gold",
+  "authors": [
+   "Majid Zolfaghari",
+   "Ahmad Mohammadi",
+   "Rasool Jalili"
+  ],
+  "volume": "13",
+  "issue": "1",
+  "pages": "144"
+ },
+ {
+  "n": 9,
+  "title": "Adaptive Sensitivity-Aware Differential Privacy Accounting for Federated Smart-Meter Theft Detection",
+  "year": "2026",
+  "venue": "Big Data and Cognitive Computing",
+  "issn": "2504-2289",
+  "doi": "10.3390/bdcc10040113",
+  "oa": "gold",
+  "authors": [
+   "Diego Labate",
+   "Dipanwita Thakur",
+   "Giancarlo Fortino"
+  ],
+  "volume": "10",
+  "issue": "4",
+  "pages": "113"
+ },
+ {
+  "n": 10,
+  "title": "Shuffle Model of Differential Privacy: Numerical Composition for Federated Learning",
+  "year": "2025",
+  "venue": "Applied Sciences",
+  "issn": "2076-3417",
+  "doi": "10.3390/app15031595",
+  "oa": "gold",
+  "authors": [
+   "Shaowei Wang",
+   "Sufen Zeng",
+   "Jin Li",
+   "Shaozheng Huang",
+   "Yuyang Chen"
+  ],
+  "volume": "15",
+  "issue": "3",
+  "pages": "1595"
+ },
+ {
+  "n": 11,
+  "title": "Exact zCDP Characterizations for Fundamental Differentially Private Mechanisms",
+  "year": "2026",
+  "venue": "LIPIcs (FORC)",
+  "issn": "none",
+  "doi": "10.4230/lipics.forc.2026.3",
+  "oa": "green",
+  "authors": [
+   "Charlie Harrison",
+   "Pasin Manurangsi"
+  ],
+  "volume": "368",
+  "issue": null,
+  "pages": "3:1-3:18"
+ },
+ {
+  "n": 12,
+  "title": "Differential Privacy for Deep and Federated Learning: A Survey",
+  "year": "2022",
+  "venue": "IEEE Access",
+  "issn": "2169-3536",
+  "doi": "10.1109/access.2022.3151670",
+  "oa": "gold",
+  "authors": [
+   "Ahmed El Ouadrhiri",
+   "Ahmed Abdelhadi"
+  ],
+  "volume": "10",
+  "issue": null,
+  "pages": "22359-22380"
+ },
+ {
+  "n": 13,
+  "title": "Effective Privacy-Preserving Collection of Health Data from a User's Wearable Device",
+  "year": "2020",
+  "venue": "Applied Sciences",
+  "issn": "2076-3417",
+  "doi": "10.3390/app10186396",
+  "oa": "OA",
+  "authors": [
+   "Jong Wook Kim",
+   "Su Mee Moon",
+   "Sang-ug Kang",
+   "Beakcheol Jang"
+  ],
+  "volume": "10",
+  "issue": "18",
+  "pages": "6396"
+ },
+ {
+  "n": 14,
+  "title": "Protecting Infinite Data Streams from Wearable Devices with Local Differential Privacy Techniques",
+  "year": "2024",
+  "venue": "Information",
+  "issn": "2078-2489",
+  "doi": "10.3390/info15100630",
+  "oa": "OA",
+  "authors": [
+   "Feng Zhao",
+   "Song Fan"
+  ],
+  "volume": "15",
+  "issue": "10",
+  "pages": "630"
+ },
+ {
+  "n": 15,
+  "title": "Sarve: synthetic data and local differential privacy for private frequency estimation",
+  "year": "2022",
+  "venue": "Cybersecurity",
+  "issn": "2523-3246",
+  "doi": "10.1186/s42400-022-00129-6",
+  "oa": "OA",
+  "authors": [
+   "Gatha Varma",
+   "Ritu Chauhan",
+   "Dhananjay Singh"
+  ],
+  "volume": "5",
+  "issue": "1",
+  "pages": "26"
+ },
+ {
+  "n": 16,
+  "title": "Numerical Composition of Differential Privacy",
+  "year": "2024",
+  "venue": "J. Privacy and Confidentiality",
+  "issn": "2575-8527",
+  "doi": "10.29012/jpc.870",
+  "oa": "OA",
+  "authors": [
+   "Sivakanth Gopi",
+   "Yin Tat Lee",
+   "Lukas Wutschitz"
+  ],
+  "volume": "14",
+  "issue": "1",
+  "pages": null
+ },
+ {
+  "n": 17,
+  "title": "Gaussian Differential Privacy",
+  "year": "2022",
+  "venue": "JRSS Series B",
+  "issn": "1369-7412",
+  "doi": "10.1111/rssb.12454",
+  "oa": "OA",
+  "authors": [
+   "Jinshuo Dong",
+   "Aaron Roth",
+   "Weijie J. Su"
+  ],
+  "volume": "84",
+  "issue": "1",
+  "pages": "3-37"
+ },
+ {
+  "n": 19,
+  "title": "Privacy amplification for wireless federated learning with Rényi differential privacy and subsampling",
+  "year": "2023",
+  "venue": "Electronic Research Archive",
+  "issn": "2688-1594",
+  "doi": "10.3934/era.2023356",
+  "oa": "OA",
+  "authors": [
+   "Qingjie Tan",
+   "Xujun Che",
+   "Shuhui Wu",
+   "Yaguan Qian",
+   "Yuan-Hong Tao"
+  ],
+  "volume": "31",
+  "issue": "11",
+  "pages": "7021-7039"
+ },
+ {
+  "n": 20,
+  "title": "Real-Time Trajectory Publishing in Mobile Crowdsensing Under Local Differential Privacy",
+  "year": "2026",
+  "venue": "Entropy",
+  "issn": "1099-4300",
+  "doi": "10.3390/e28101052",
+  "oa": "OA",
+  "authors": [
+   "Hongyi Zhang",
+   "Liquan Chen",
+   "Huiyu Fang",
+   "Jianchang Lai",
+   "Xinyuan Sun"
+  ],
+  "volume": "28",
+  "issue": "10",
+  "pages": "1052"
+ },
+ {
+  "n": 21,
+  "title": "Federated Learning of Gboard Language Models with Differential Privacy",
+  "year": "2023",
+  "venue": "ACL (Industry)",
+  "issn": "0736-587X",
+  "doi": "10.18653/v1/2023.acl-industry.60",
+  "oa": "OA",
+  "authors": [
+   "Zheng Xu",
+   "Yanxiang Zhang",
+   "Galen Andrew",
+   "Christopher A. Choquette-Choo",
+   "Peter Kairouz",
+   "H. Brendan McMahan",
+   "Jesse Rosenstock",
+   "Yuanbo Zhang"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "629-639"
+ },
+ {
+  "n": 23,
+  "title": "Enhanced HAR with smartphone sensor data, hybrid feature selection",
+  "year": "2020",
+  "venue": "Sensors",
+  "issn": "1424-8220",
+  "doi": "10.3390/s20010317",
+  "oa": "OA",
+  "authors": [
+   "Nadeem Ahmed",
+   "Jahir Ibna Rafiq",
+   "Md. Rashedul Islam"
+  ],
+  "volume": "20",
+  "issue": "1",
+  "pages": "317"
+ },
+ {
+  "n": 24,
+  "title": "HAR using inertial, physiological, environmental sensors: survey",
+  "year": "2020",
+  "venue": "IEEE Access",
+  "issn": "2169-3536",
+  "doi": "10.1109/access.2020.3037715",
+  "oa": "OA",
+  "authors": [
+   "Florenc Demrozi",
+   "Graziano Pravadelli",
+   "Azra Bihorac",
+   "Parisa Rashidi"
+  ],
+  "volume": "8",
+  "issue": null,
+  "pages": "210816-210836"
+ },
+ {
+  "n": 25,
+  "title": "Seeing through health IT: transparency, privacy, regulation",
+  "year": "2020",
+  "venue": "J. Law and the Biosciences",
+  "issn": "2053-9711",
+  "doi": "10.1093/jlb/lsaa062",
+  "oa": "OA",
+  "authors": [
+   "Bonnie Kaplan"
+  ],
+  "volume": "7",
+  "issue": "1",
+  "pages": "lsaa062"
+ },
+ {
+  "n": 26,
+  "title": "Integration of Federated Learning and Blockchain in Health Care: Tutorial on Medical Data, Architectures, Privacy, Security, and Regulatory Compliance",
+  "year": "2026",
+  "venue": "J. Medical Internet Research",
+  "issn": "1438-8871",
+  "doi": "10.2196/80178",
+  "oa": "OA",
+  "authors": [
+   "Yahya Shahsavari",
+   "Yaser Baseri",
+   "Abdelhakim Senhaji Hafid",
+   "Oussama Abderrahmane Dambri",
+   "Dimitrios Makrakis"
+  ],
+  "volume": "28",
+  "issue": null,
+  "pages": "e80178"
+ },
+ {
+  "n": 27,
+  "title": "Concurrent Composition for Interactive Differential Privacy with Adaptive Privacy-Loss Parameters",
+  "year": "2025",
+  "venue": "J. Privacy and Confidentiality",
+  "issn": "2575-8527",
+  "doi": "10.29012/jpc.918",
+  "oa": "OA",
+  "authors": [
+   "Samuel Haney",
+   "Michael Shoemate",
+   "Grace Tian",
+   "Salil P. Vadhan",
+   "Andrew Vyrros",
+   "Vicki Xu",
+   "Wanrong Zhang"
+  ],
+  "volume": "15",
+  "issue": "2",
+  "pages": null
+ },
+ {
+  "n": 28,
+  "title": "SeRaNDiP: Leveraging Inherent Sensor Random Noise for Differential Privacy Preservation in Wearable Community Sensing Applications",
+  "year": "2023",
+  "venue": "Proc. ACM IMWUT",
+  "issn": "2474-9567",
+  "doi": "10.1145/3596252",
+  "oa": "OA",
+  "authors": [
+   "Ayanga Imesha Kumari Kalupahana",
+   "Ananta Narayanan Balaji",
+   "Xiaokui Xiao",
+   "Li-Shiuan Peh"
+  ],
+  "volume": "7",
+  "issue": "2",
+  "pages": "1-38"
+ },
+ {
+  "n": 29,
+  "title": "Privacy-preserving IoT Framework for Activity Recognition in Personal Healthcare Monitoring",
+  "year": "2021",
+  "venue": "ACM Trans. Computing for Healthcare",
+  "issn": "2637-8051",
+  "doi": "10.1145/3416947",
+  "oa": "OA",
+  "authors": [
+   "Théo Jourdan",
+   "Antoine Boutet",
+   "Amine Bahi",
+   "Carole Frindel"
+  ],
+  "volume": "2",
+  "issue": "1",
+  "pages": "1-22"
+ },
+ {
+  "n": 30,
+  "title": "REMS: Benchmarking Re-identification Risks and Privacy Vulnerability in Mobile Sensing",
+  "year": "2026",
+  "venue": "Proc. ACM IMWUT",
+  "issn": "2474-9567",
+  "doi": "10.1145/3857978",
+  "oa": "OA",
+  "authors": [
+   "Xinyu Chen",
+   "Zhiyuan Wang",
+   "Kunlin Cai",
+   "Lakmal Meegahapola",
+   "Laura E. Barnes"
+  ],
+  "volume": "10",
+  "issue": "4",
+  "pages": "1-37"
+ },
+ {
+  "n": 31,
+  "title": "Local differential privacy and its applications: A comprehensive survey",
+  "year": "2024",
+  "venue": "Computer Standards & Interfaces",
+  "issn": "0920-5489",
+  "doi": "10.1016/j.csi.2023.103827",
+  "oa": "OA",
+  "authors": [
+   "Mengmeng Yang",
+   "Taolin Guo",
+   "Tianqing Zhu",
+   "Ivan Tjuawinata",
+   "Jun Zhao",
+   "Kwok-Yan Lam"
+  ],
+  "volume": "89",
+  "issue": null,
+  "pages": "103827"
+ },
+ {
+  "n": 32,
+  "title": "Data Poisoning in Longitudinal Local Differential Privacy: Attacks and Analysis",
+  "year": "2026",
+  "venue": "Lecture Notes in Computer Science",
+  "issn": "0302-9743",
+  "doi": "10.1007/978-3-032-33260-8_7",
+  "oa": "OA",
+  "authors": [
+   "Antonio A. Marreiras Neto",
+   "Héber H. Arcolezi",
+   "Javam C. Machado"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "124-141"
+ },
+ {
+  "n": 33,
+  "title": "Differential Privacy in Practice: Lessons Learned From 10 Years of Real-World Applications",
+  "year": "2026",
+  "venue": "IEEE Security & Privacy",
+  "issn": "1540-7993",
+  "doi": "10.1109/msec.2025.3578104",
+  "oa": "OA",
+  "authors": [
+   "Luis Del Vasto-Terrientes",
+   "David Sánchez",
+   "Josep Domingo-Ferrer"
+  ],
+  "volume": "24",
+  "issue": "1",
+  "pages": "6-15"
+ },
+ {
+  "n": 34,
+  "title": "LinkedIn's Audience Engagements API: A Privacy Preserving Data Analytics System at Scale",
+  "year": "2021",
+  "venue": "J. Privacy and Confidentiality",
+  "issn": "2575-8527",
+  "doi": "10.29012/jpc.782",
+  "oa": "OA",
+  "authors": [
+   "Ryan Rogers",
+   "Subbu Subramaniam",
+   "Sean X. Peng",
+   "David Durfee",
+   "Seunghyun Lee",
+   "Santosh Kumar Kancha",
+   "Shraddha Sahay",
+   "Parvez Ahammad"
+  ],
+  "volume": "11",
+  "issue": "3",
+  "pages": null
+ },
+ {
+  "n": 35,
+  "title": "Reviewing the Privacy Implications of India's Digital Personal Data Protection Act (2023) from Library Contexts",
+  "year": "2024",
+  "venue": "DESIDOC J. Library & Information Technology",
+  "issn": "0974-0643",
+  "doi": "10.14429/djlit.44.1.18410",
+  "oa": "OA",
+  "authors": [
+   "Chanlang Ki Bareh"
+  ],
+  "volume": "44",
+  "issue": "1",
+  "pages": "50-58"
+ },
+ {
+  "n": 36,
+  "title": "Optimizing Communication and Device Clustering for Clustered Federated Learning With Differential Privacy",
+  "year": "2026",
+  "venue": "IEEE Trans. Mobile Computing",
+  "issn": "1536-1233",
+  "doi": "10.1109/tmc.2025.3592885",
+  "oa": "OA",
+  "authors": [
+   "Dongyu Wei",
+   "Xiaoren Xu",
+   "Shiwen Mao",
+   "Mingzhe Chen"
+  ],
+  "volume": "25",
+  "issue": "1",
+  "pages": "419-433"
+ },
+ {
+  "n": 37,
+  "title": "Federated learning for energy constrained devices: systematic mapping",
+  "year": "2023",
+  "venue": "Cluster Computing",
+  "issn": "1386-7857",
+  "doi": "10.1007/s10586-022-03763-4",
+  "oa": "OA",
+  "authors": [
+   "Rachid El Mokadem",
+   "Yann Ben Maissa",
+   "Zineb El Akkaoui"
+  ],
+  "volume": "26",
+  "issue": "2",
+  "pages": "1685-1708"
+ },
+ {
+  "n": 38,
+  "title": "Privacy Amplification via Shuffling: Unified, Simplified, Tightened",
+  "year": "2024",
+  "venue": "PVLDB",
+  "issn": "2150-8097",
+  "doi": "10.14778/3659437.3659444",
+  "oa": "OA",
+  "authors": [
+   "Shaowei Wang",
+   "Yun Peng",
+   "Jin Li",
+   "Zikai Alex Wen",
+   "Zhipeng Li",
+   "Shiyu Yu",
+   "Di Wang",
+   "Wei Yang"
+  ],
+  "volume": "17",
+  "issue": "8",
+  "pages": "1870-1883"
+ },
+ {
+  "n": 39,
+  "title": "Privacy Enhancement Via Dummy Points in the Shuffle Model",
+  "year": "2024",
+  "venue": "IEEE Trans. Dependable Secure Computing",
+  "issn": "1545-5971",
+  "doi": "10.1109/tdsc.2023.3263162",
+  "oa": "OA",
+  "authors": [
+   "Xiaochen Li",
+   "Weiran Liu",
+   "Hanwen Feng",
+   "Kunzhe Huang",
+   "Yuke Hu",
+   "Jinfei Liu",
+   "Kui Ren",
+   "Zhan Qin"
+  ],
+  "volume": "21",
+  "issue": "3",
+  "pages": "1001-1016"
+ },
+ {
+  "n": 40,
+  "title": "Differentially Private Numerical Vector Analyses in the Local and Shuffle Model",
+  "year": "2025",
+  "venue": "IEEE Trans. Dependable Secure Computing",
+  "issn": "1545-5971",
+  "doi": "10.1109/tdsc.2023.3340178",
+  "oa": "OA",
+  "authors": [
+   "Shaowei Wang",
+   "Shiyu Yu",
+   "Xiaojun Ren",
+   "Jin Li",
+   "Yuntong Li",
+   "Wei Yang",
+   "Hongyang Yan",
+   "Jin Li"
+  ],
+  "volume": "22",
+  "issue": "1",
+  "pages": "1-15"
+ },
+ {
+  "n": 41,
+  "title": "Privacy-Preserving SGD on Shuffle Model",
+  "year": "2023",
+  "venue": "Journal of Mathematics",
+  "issn": "2314-4629",
+  "doi": "10.1155/2023/4055950",
+  "oa": "OA",
+  "authors": [
+   "Lingjie Zhang",
+   "Hai Zhang"
+  ],
+  "volume": "2023",
+  "issue": null,
+  "pages": "4055950"
+ },
+ {
+  "n": 42,
+  "title": "Shuffled Model of Federated Learning: Privacy, Accuracy and Communication Trade-Offs",
+  "year": "2021",
+  "venue": "IEEE J. Sel. Areas Inf. Theory",
+  "issn": "2641-8770",
+  "doi": "10.1109/jsait.2021.3056102",
+  "oa": "OA",
+  "authors": [
+   "Antonious M. Girgis",
+   "Deepesh Data",
+   "Suhas N. Diggavi",
+   "Peter Kairouz",
+   "Ananda Theertha Suresh"
+  ],
+  "volume": "2",
+  "issue": "1",
+  "pages": "464-478"
+ },
+ {
+  "n": 44,
+  "title": "On the Risks of Collecting Multidimensional Data Under Local Differential Privacy",
+  "year": "2023",
+  "venue": "PVLDB",
+  "issn": "2150-8097",
+  "doi": "10.14778/3579075.3579086",
+  "oa": "OA",
+  "authors": [
+   "Héber H. Arcolezi",
+   "Sébastien Gambs",
+   "Jean-François Couchot",
+   "Catuscia Palamidessi"
+  ],
+  "volume": "16",
+  "issue": "5",
+  "pages": "1126-1139"
+ },
+ {
+  "n": 45,
+  "title": "PLDP: Personalized Local Differential Privacy for Multidimensional Data Aggregation",
+  "year": "2021",
+  "venue": "Security and Communication Networks",
+  "issn": "1939-0122",
+  "doi": "10.1155/2021/6684179",
+  "oa": "OA",
+  "authors": [
+   "Zixuan Shen",
+   "Zhihua Xia",
+   "Peipeng Yu"
+  ],
+  "volume": "2021",
+  "issue": null,
+  "pages": "1-13"
+ },
+ {
+  "n": 46,
+  "title": "Local differential privacy-based frequent sequence mining",
+  "year": "2022",
+  "venue": "J. King Saud Univ. CIS",
+  "issn": "1319-1578",
+  "doi": "10.1016/j.jksuci.2022.04.013",
+  "oa": "OA",
+  "authors": [
+   "Teng Wang",
+   "Zhi Jian Hu"
+  ],
+  "volume": "34",
+  "issue": "6",
+  "pages": "3591-3601"
+ },
+ {
+  "n": 47,
+  "title": "Key-Value Data Collection with Distribution Estimation under Local Differential Privacy",
+  "year": "2022",
+  "venue": "Security and Communication Networks",
+  "issn": "1939-0122",
+  "doi": "10.1155/2022/1330251",
+  "oa": "OA",
+  "authors": [
+   "Xiaoguang Li",
+   "Haonan Yan",
+   "Gewei Zheng",
+   "Hui Li",
+   "Fenghua Li"
+  ],
+  "volume": "2022",
+  "issue": null,
+  "pages": "1-20"
+ },
+ {
+  "n": 48,
+  "title": "Trajectory Data Collection with Local Differential Privacy",
+  "year": "2023",
+  "venue": "PVLDB",
+  "issn": "2150-8097",
+  "doi": "10.14778/3603581.3603597",
+  "oa": "OA",
+  "authors": [
+   "Yuemin Zhang",
+   "Qingqing Ye",
+   "Rui Chen",
+   "Haibo Hu",
+   "Qilong Han"
+  ],
+  "volume": "16",
+  "issue": "10",
+  "pages": "2591-2604"
+ },
+ {
+  "n": 101,
+  "title": "Calibrating Noise to Sensitivity in Private Data Analysis",
+  "year": "2006",
+  "venue": "Lecture Notes in Computer Science",
+  "issn": "",
+  "doi": "10.1007/11681878_14",
+  "oa": "closed",
+  "authors": [
+   "Cynthia Dwork",
+   "Frank McSherry",
+   "Kobbi Nissim",
+   "Adam Davison Smith"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "265-284"
+ },
+ {
+  "n": 102,
+  "title": "The Algorithmic Foundations of Differential Privacy",
+  "year": "2014",
+  "venue": "Foundations and Trends in Theoretical Computer Science",
+  "issn": "",
+  "doi": "10.1561/0400000042",
+  "oa": "green",
+  "authors": [
+   "Cynthia Dwork",
+   "Aaron Roth"
+  ],
+  "volume": "9",
+  "issue": "3-4",
+  "pages": "211-487"
+ },
+ {
+  "n": 103,
+  "title": "What Can We Learn Privately?",
+  "year": "2011",
+  "venue": "SIAM J. Computing",
+  "issn": "",
+  "doi": "10.1137/090756090",
+  "oa": "green",
+  "authors": [
+   "Shiva Prasad Kasiviswanathan",
+   "Homin K. Lee",
+   "Kobbi Nissim",
+   "Sofya Raskhodnikova",
+   "Adam Davison Smith"
+  ],
+  "volume": "40",
+  "issue": "3",
+  "pages": "793-826"
+ },
+ {
+  "n": 104,
+  "title": "Randomized Response: A Survey Technique for Eliminating Evasive Answer Bias",
+  "year": "1965",
+  "venue": "J. American Statistical Association",
+  "issn": "",
+  "doi": "10.1080/01621459.1965.10480775",
+  "oa": "closed",
+  "authors": [
+   "Stanley Leon Warner"
+  ],
+  "volume": "60",
+  "issue": "309",
+  "pages": "63-69"
+ },
+ {
+  "n": 105,
+  "title": "RAPPOR: Randomized Aggregatable Privacy-Preserving Ordinal Response",
+  "year": "2014",
+  "venue": "Proc. ACM SIGSAC Conf. Computer and Communications Security (CCS)",
+  "issn": "",
+  "doi": "10.1145/2660267.2660348",
+  "oa": "bronze",
+  "authors": [
+   "Úlfar Erlingsson",
+   "Vasyl Pihur",
+   "Aleksandra Korolova"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "1054-1067"
+ },
+ {
+  "n": 106,
+  "title": "Rényi Differential Privacy",
+  "year": "2017",
+  "venue": "Proc. IEEE Computer Security Foundations Symp. (CSF)",
+  "issn": "",
+  "doi": "10.1109/csf.2017.11",
+  "oa": "green",
+  "authors": [
+   "Ilya Mironov"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "263-275"
+ },
+ {
+  "n": 107,
+  "title": "Concentrated Differential Privacy: Simplifications, Extensions, and Lower Bounds",
+  "year": "2016",
+  "venue": "Lecture Notes in Computer Science",
+  "issn": "",
+  "doi": "10.1007/978-3-662-53641-4_24",
+  "oa": "green",
+  "authors": [
+   "Mark Bun",
+   "Thomas Steinke"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "635-658"
+ },
+ {
+  "n": 108,
+  "title": "Amplification by Shuffling: From Local to Central Differential Privacy via Anonymity",
+  "year": "2019",
+  "venue": "Proc. ACM-SIAM Symp. Discrete Algorithms (SODA)",
+  "issn": "",
+  "doi": "10.1137/1.9781611975482.151",
+  "oa": "closed",
+  "authors": [
+   "Úlfar Erlingsson",
+   "Vitaly Feldman",
+   "Ilya Mironov",
+   "Ananth Raghunathan",
+   "Kunal Talwar",
+   "Abhradeep Guha Thakurta"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "2468-2479"
+ },
+ {
+  "n": 109,
+  "title": "Distributed Differential Privacy via Shuffling",
+  "year": "2019",
+  "venue": "Lecture Notes in Computer Science",
+  "issn": "",
+  "doi": "10.1007/978-3-030-17653-2_13",
+  "oa": "green",
+  "authors": [
+   "Albert Cheu",
+   "Adam Davison Smith",
+   "Jonathan Ullman",
+   "David Zeber",
+   "Maxim Zhilyaev"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "375-403"
+ },
+ {
+  "n": 110,
+  "title": "The Composition Theorem for Differential Privacy",
+  "year": "2017",
+  "venue": "IEEE Trans. Information Theory",
+  "issn": "",
+  "doi": "10.1109/tit.2017.2685505",
+  "oa": "diamond",
+  "authors": [
+   "Peter Kairouz",
+   "Sewoong Oh",
+   "Pramod Viswanath"
+  ],
+  "volume": "63",
+  "issue": "6",
+  "pages": "4037-4049"
+ },
+ {
+  "n": 111,
+  "title": "Boosting and Differential Privacy",
+  "year": "2010",
+  "venue": "Proc. IEEE Annu. Symp. Foundations of Computer Science (FOCS)",
+  "issn": "",
+  "doi": "10.1109/focs.2010.12",
+  "oa": "closed",
+  "authors": [
+   "Cynthia Dwork",
+   "Guy N. Rothblum",
+   "Salil P. Vadhan"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "51-60"
+ },
+ {
+  "n": 112,
+  "title": "Minimax Optimal Procedures for Locally Private Estimation",
+  "year": "2018",
+  "venue": "J. American Statistical Association",
+  "issn": "",
+  "doi": "10.1080/01621459.2017.1389735",
+  "oa": "green",
+  "authors": [
+   "John C. Duchi",
+   "Michael I. Jordan",
+   "Martin J. Wainwright"
+  ],
+  "volume": "113",
+  "issue": "521",
+  "pages": "182-201"
+ },
+ {
+  "n": 113,
+  "title": "Deep Learning with Differential Privacy",
+  "year": "2016",
+  "venue": "Proc. ACM SIGSAC Conf. Computer and Communications Security (CCS)",
+  "issn": "",
+  "doi": "10.1145/2976749.2978318",
+  "oa": "hybrid",
+  "authors": [
+   "Martín Abadi",
+   "Andy Chu",
+   "Ian J. Goodfellow",
+   "H. Brendan McMahan",
+   "Ilya Mironov",
+   "Kunal Talwar",
+   "Li Zhang"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "308-318"
+ },
+ {
+  "n": 114,
+  "title": "Prochlo: Strong Privacy for Analytics in the Crowd",
+  "year": "2017",
+  "venue": "Proc. ACM Symp. Operating Systems Principles (SOSP)",
+  "issn": "",
+  "doi": "10.1145/3132747.3132769",
+  "oa": "bronze",
+  "authors": [
+   "Andrea Bittau",
+   "Úlfar Erlingsson",
+   "Petros Maniatis",
+   "Ilya Mironov",
+   "Ananth Raghunathan",
+   "David Lie",
+   "Mitch Rudominer",
+   "Ushasree Kode",
+   "Julien Tinnes",
+   "Bernhard Seefeld"
+  ],
+  "volume": null,
+  "issue": null,
+  "pages": "441-459"
+ }
+]

@@ -1,0 +1,10 @@
+{"device":"SM-A528B (Galaxy A52s 5G), Android 14, Termux, Python 3.14.10",
+ "protocol":"7 alternating phases of 300 s (idle, crossledger, idle, rdp_static, idle, naive, idle); sampling every 10 s via termux-battery-status; airplane mode, unplugged; battery 85% -> 79%",
+ "idle_phase_mean_current_uA":[579821,424259,536071,497857],
+ "load_phase_mean_current_uA":{"crossledger":811679,"rdp_static":817360,"naive":685037},
+ "windows":{"crossledger":38244,"rdp_static":422040,"naive":64232976},
+ "windows_per_s":{"crossledger":127.45,"rdp_static":1406.79,"naive":214109.72},
+ "robust_analysis":{
+  "crossledger":{"adjacent":{"median_mA":848.0,"base_mA":490.5,"extra_mA":357.5,"V":4.041,"mJ_per_window":11.3346},"all_idle":{"median_mA":848.0,"base_mA":533.9,"extra_mA":314.1,"V":4.041,"mJ_per_window":9.9594},"samples_dropped":1},
+  "rdp_static":{"adjacent":{"median_mA":849.0,"base_mA":488.2,"extra_mA":360.8,"V":4.02,"mJ_per_window":1.031},"all_idle":{"median_mA":849.0,"base_mA":533.9,"extra_mA":315.1,"V":4.02,"mJ_per_window":0.9006},"samples_dropped":1},
+  "naive":{"adjacent":{"median_mA":682.0,"base_mA":577.2,"extra_mA":104.8,"V":4.04,"mJ_per_window":0.002},"all_idle":{"median_mA":682.0,"base_mA":533.9,"extra_mA":148.1,"V":4.04,"mJ_per_window":0.0028},"samples_dropped":0}}}
