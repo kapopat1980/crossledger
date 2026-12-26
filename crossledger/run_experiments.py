@@ -103,7 +103,7 @@ LABEL = {'naive': 'Naive sequential', 'equal_split': 'Equal per-source split', '
          'rappor': 'RAPPOR-style (memoised)', 'crossledger': 'CrossLedger (proposed)'}
 ABL = {
     'Full CrossLedger': {},
-    '- sensitivity-aware allocation': dict(sens_aware=False),
+    '+ sensitivity-aware allocation': dict(sens_aware=True),
     '- reserve': dict(reserve=0.0),
     '- graceful degradation': dict(degrade=False),
     '- exact RDP curves (envelope charge)': dict(exact_ledger=False),

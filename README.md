@@ -16,3 +16,7 @@ references/refs_full.json lists the 45 cited references (DOI, venue, ISSN, OA st
 
 Add a LICENSE of your choice (e.g. MIT for code, CC-BY-4.0 for results/figures) before publishing.
 Reference metadata cross-checked against OpenAlex, Crossref and publisher pages (see references/refs_full.json).
+
+
+## Allocator default and confirmatory run
+The sensitivity-aware (water-filling) allocator was the default in the first set of runs (kept in `crossledger/results_v1_sensaware/`). It lowered accuracy, so the default is now an equal share across channels (`sens_aware=False`). The change was confirmed with `python confirm_allocator.py` on fresh seeds 200-209 (results in `results/confirm_allocator.json`); all reporting results were re-run with the new default.

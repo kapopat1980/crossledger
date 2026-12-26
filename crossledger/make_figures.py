@@ -63,7 +63,7 @@ fig, ax = plt.subplots(figsize=(7.2, 4.4)); ax.axis('off'); ax.set_xlim(0, 12); 
 steps = [('Window t starts: release requests\n(regular + ad hoc)', 6.5),
          ('Read ledger: remaining budget rho_rem\n(largest rho with eps(ledger + alpha*rho) <= E)', 5.4),
          ('Pace: rho_win = (1-r_t) rho_rem * w_t / sum w\n(reserve r_t decays to 0)', 4.3),
-         ('Allocate rho_c per channel\n(saturating relative-error water-filling)', 3.2),
+         ('Allocate rho_c per channel\n(equal share; water-filling optional)', 3.2),
          ('Calibrate mechanism to rho_c; charge exact\nRenyi curve to ledger; release', 2.1)]
 for t, y in steps:
     box(ax, 0.3, y, 5.4, 0.85, t, fs=7.5)

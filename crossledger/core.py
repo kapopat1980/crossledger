@@ -421,7 +421,7 @@ class RapporLite(Method):
 class CrossLedger(Method):
     name = 'CrossLedger (proposed)'
 
-    def __init__(self, chs, T, E, N, reserve=0.15, gamma=1.0, sens_aware=True, degrade=True,
+    def __init__(self, chs, T, E, N, reserve=0.15, gamma=1.0, sens_aware=False, degrade=True,
                  exact_ledger=True, name=None):
         super().__init__(chs, T, E, N)
         self.R = np.zeros((self.nch, len(ALPHAS)))

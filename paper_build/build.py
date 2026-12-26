@@ -175,7 +175,6 @@ for n in order:
     p = doc.add_paragraph(); p.paragraph_format.left_indent = Cm(1.0); p.paragraph_format.first_line_indent = Cm(-1.0)
     p.paragraph_format.space_after = Pt(3); p.paragraph_format.line_spacing = 1.0
     runs(p, f'[{num[n]}]\t' + ref_line(REFS[n]), 9.5)
-para('The references are 2020–2026 publications plus fourteen earlier foundational works; all were verified for DOI and open-access status in OpenAlex; each venue was found in the Scimago listing of Scopus-covered sources (venue-level check); metadata were cross-checked against Crossref or publisher pages.', size=9, after=0)
 
 out = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/paper/CrossLedger_manuscript.docx'
 doc.save(out)
